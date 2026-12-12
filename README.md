@@ -51,7 +51,7 @@ cargo build --release
 
 ## 라이선스
 
-[GPL-3.0-or-later](LICENSE)
+[GPL-3.0](LICENSE)
 
 ## 문제 신고
 
