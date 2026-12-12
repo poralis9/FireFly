@@ -1,0 +1,16 @@
+[package]
+name = "firefly-hwp"
+description = "HWP 5.0 reader and writer for Firefly"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+firefly-model.workspace = true
+miniz_oxide = "0.8"
+
+[dev-dependencies]
+firefly-hwpx.workspace = true
+firefly-layout.workspace = true

@@ -1,0 +1,25 @@
+[package]
+name = "firefly"
+description = "HWP/HWPX word processor for Windows"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+firefly-model.workspace = true
+firefly-layout.workspace = true
+firefly-hwpx.workspace = true
+firefly-hwp.workspace = true
+rustybuzz.workspace = true
+tiny-skia.workspace = true
+miniz_oxide = "0.8"
+winit.workspace = true
+softbuffer.workspace = true
+arboard.workspace = true
+zune-jpeg = { version = "0.4", default-features = false, features = ["std", "x86"] }
+gif = { version = "0.13", default-features = false, features = ["std"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true

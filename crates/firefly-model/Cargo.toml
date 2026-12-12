@@ -1,0 +1,11 @@
+[package]
+name = "firefly-model"
+description = "Document model and editing for Firefly"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+unicode-segmentation.workspace = true

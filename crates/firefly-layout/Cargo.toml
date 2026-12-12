@@ -1,0 +1,13 @@
+[package]
+name = "firefly-layout"
+description = "Text shaping and page layout for Firefly"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+firefly-model.workspace = true
+fontdb.workspace = true
+rustybuzz.workspace = true

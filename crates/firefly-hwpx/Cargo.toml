@@ -1,0 +1,16 @@
+[package]
+name = "firefly-hwpx"
+description = "HWPX (OWPML) reader and writer for Firefly"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+firefly-model.workspace = true
+miniz_oxide = "0.8"
+crc32fast = "1.5"
+
+[dev-dependencies]
+firefly-layout.workspace = true
