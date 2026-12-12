@@ -19,10 +19,17 @@ Firefly는 Rust로 만든 Windows용 워드 프로세서입니다. **HWP(5.0)** 
 
 ## 2. 직접 빌드하기
 
+### Rust 설치
+
 ```powershell
 Invoke-WebRequest https://win.rustup.rs/x86_64 -OutFile rustup-init.exe
 .\rustup-init.exe -y --default-host x86_64-pc-windows-gnu --default-toolchain stable
 $env:Path = "$env:USERPROFILE\.cargo\bin;$env:Path"
+```
+
+### Firefly 빌드
+
+```powershell
 git clone https://github.com/poralis9/FireFly.git
 cd FireFly
 cargo build --release
